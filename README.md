@@ -15,6 +15,18 @@ the token.
 > is live on testnet** — this project does NOT claim on-chain ML-DSA
 > verification; it ships a PQ-ready seam instead (see `docs/pq-ready.md`).
 
+## Submission status (3 Dec 2026)
+
+- **Demo video:** `docs/demo-video.mp4` (2:30, 1920×1080). The demo loop is
+  labelled **SIMULASI** — it is a real fork test against live tUSD8, not
+  testnet transactions yet.
+- **Testnet deploy: PENDING FAUCET.** Deployer
+  `0x99DfBC8E6654647B1e9d07F89D355964B1EDA0C2` holds 0 tQDAY / 0 tUSD8
+  (checked 3 Dec 2026). Discord `/faucet` never confirmed; the on-chain
+  faucet contract holds 0 tQDAY / 0 tUSD8. Full status + the alternative
+  faucet route: `SUBMISSION.md`.
+- **Tests:** `forge test` 41/41 green (39 unit + 2 fork vs real tUSD8).
+
 ## How it works
 
 ```
